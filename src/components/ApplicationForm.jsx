@@ -21,7 +21,7 @@ const ApplicationForm = () => {
     try {
       setSubmissionStatus("submitting");
       // Adjust URL to match your backend port
-      await axios.post("http://localhost:5000/api/applications", data);
+      await axios.post("https://my-drop-backend.onrender.com/api/applications", data);
       setSubmissionStatus("success");
       reset();
     } catch (error) {
